@@ -1,4 +1,4 @@
-Database – PHP / MySQL (written by Bernardo Pepa)
+Database – PHP / MySQL (Bernardo)
 
 We will be using PHP and MySQL to handle all the database needs. PHP is a server-side scripting language that can be used to connect and manipulate databases. MySQL is one of the most popular database systems used with PHP. 
 
