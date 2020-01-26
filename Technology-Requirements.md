@@ -29,3 +29,6 @@ Some of the benefits of using PHP and MySQL in Web Development include:
 * Wider support for other popular databases like Informix, Oracle, Sybase, etc.
 
 Source: https://www.omkarsoft.com/blog/top-benefits-using-php-mysql-developing-dynamic-websites/
+
+
+
