@@ -42,4 +42,9 @@ JavaScript is our language of choice for client-side development. It is the most
 
 https://www.hackreactor.com/blog/why-javascript-is-the-best-coding-language-to-learn
 
+**Hosting and Testing:(Kim Tewksbury)**
+
+For our website and hosting services, we are decidedly caught between the options of utilizing a 3rd party provider such as services procured from Amazon Web Services (AWS)and the option of hosting our website from a virtual machine provided to us through our institution.
+
+Testing our website we are planning on utilizing a number of tools and software/ framework packages designed to stress test and evaluate how our website will respond to working with other dynamic content such as that which would be provided as part of our cohort integration but also tools such as Samurai WTF and similarly designed tools to harden our content and follow best practices for website design and security guidelines.
 
