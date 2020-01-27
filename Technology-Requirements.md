@@ -31,4 +31,13 @@ Some of the benefits of using PHP and MySQL in Web Development include:
 Source: https://www.omkarsoft.com/blog/top-benefits-using-php-mysql-developing-dynamic-websites/
 
 
+*****************************************************************************************************
+
+
+**Client-Side Language: JavaScript, HTML5, and CSS3: (Zhenya Weston)**
+
+For client-side languages, we chose JavaScript. HTML5 and CSS3 we will be using in the process of creating a responsive and dynamic portfolio website. The website must be responsive enough to accommodate various types of devices such as PCs, tablets, and phones. CSS3 will add extensively to an overall appearance to the website such as background colors, layouts, and fonts. JavaScript will be used to validate forms that will be used on our website and provide many interactive features to our website such as slides, pop-up menus, etc. 
+JavaScript is our language of choice for client-side development. It is the most popular and versatile scripting language to use, and it is already built-in into browsers.
+https://www.hackreactor.com/blog/why-javascript-is-the-best-coding-language-to-learn
+
 
