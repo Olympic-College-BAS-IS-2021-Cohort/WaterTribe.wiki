@@ -15,9 +15,9 @@ Primary Fields:
 * Team Member's Name (First and Last)
 * Image of Each Cohort Member
 * IT Background 
-1. Education
-1. Work
-1. Activities/Projects
+* * Education
+* * Work
+* * Activities/Projects
 
 Field Types being used: text, whole numbers, decimal numbers, dates
 
