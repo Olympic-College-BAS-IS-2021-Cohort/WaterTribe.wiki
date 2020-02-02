@@ -7,7 +7,6 @@ wireframe diagram of web site : what are the pages, and what will they show, how
 Record Types - These define the type of entities or research objects you wish to capture (e.g. Web Page, Person, Organization, Digital Media, etc.).
 
 * Primary Record Type: Person
-* Other Record Type: Digital media item (image)
 * Note: Each team member will have their own record in the database. 
 
 Fields - These are the properties or attributes that describe your record types (e.g. Gender, Age, Height etc.).
@@ -15,9 +14,14 @@ Fields - These are the properties or attributes that describe your record types 
 Primary Fields:
 * Team Member's Name (First and Last)
 * Image of Each Cohort Member
-* IT Background (Education, Work, Activities/Projects)
+* IT Background 
+1. Education
+1. Work
+1. Activities/Projects
 
 Field Types being used: text, whole numbers, decimal numbers, dates
+
+![](https://imgur.com/Ln8HbdM)
 
 Sources: http://heuristnetwork.org/define-database-structure/ | https://www.advanced-ict.info/databases/structure.html
 
