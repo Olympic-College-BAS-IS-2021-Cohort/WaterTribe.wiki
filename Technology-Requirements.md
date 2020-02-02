@@ -15,7 +15,7 @@ Source: IS 302 - Portfolio Website Project Requirements
 
 ***********************************
 
-**Database – PHP / MySQL (Bernardo)**
+**Database – PHP / MySQL (Written by: Bernardo Pepa)**
 
 We will be using PHP and MySQL to handle all the database needs. PHP is a server-side scripting language that can be used to connect and manipulate databases. MySQL is one of the most popular database systems used with PHP. 
 
@@ -34,7 +34,7 @@ Source: https://www.omkarsoft.com/blog/top-benefits-using-php-mysql-developing-d
 *****************************************************************************************************
 
 
-**Client-Side Language: JavaScript, HTML5, and CSS3: (Zhenya Weston)**
+**Client-Side Language: JavaScript, HTML5, and CSS3: (Written by: Zhenya Weston)**
 
 For client-side languages, we chose JavaScript. HTML5 and CSS3 we will be using in the process of creating a responsive and dynamic portfolio website. The website must be responsive enough to accommodate various types of devices such as PCs, tablets, and phones. CSS3 will add extensively to an overall appearance to the website such as background colors, layouts, and fonts. JavaScript will be used to validate forms that will be used on our website and provide many interactive features to our website such as slides, pop-up menus, etc. 
 
@@ -42,7 +42,7 @@ JavaScript is our language of choice for client-side development. It is the most
 
 https://www.hackreactor.com/blog/why-javascript-is-the-best-coding-language-to-learn
 
-**Hosting and Testing:(Kim Tewksbury)**
+**Hosting and Testing:(Written by: Kim Tewksbury)**
 
 For our website and hosting services, we are decidedly caught between the options of utilizing a 3rd party provider such as services procured from Amazon Web Services (AWS)and the option of hosting our website from a virtual machine provided to us through our institution.
 
