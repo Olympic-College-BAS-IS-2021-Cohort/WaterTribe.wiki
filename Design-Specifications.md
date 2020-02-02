@@ -4,6 +4,9 @@ wireframe diagram of web site : what are the pages, and what will they show, how
 
 **Database Structure (Written by: Bernardo Pepa)** 
 
+Programming Language: PHP
+Database: MySQL
+
 Record Types - These define the type of entities or research objects you wish to capture (e.g. Web Page, Person, Organization, Digital Media, etc.).
 
 * Primary Record Type: Person
