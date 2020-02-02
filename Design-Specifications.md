@@ -21,7 +21,7 @@ Primary Fields:
 
 Field Types being used: text, whole numbers, decimal numbers, dates
 
-![](https://imgur.com/Ln8HbdM)
+![](https://i.imgur.com/Ln8HbdM.png)
 
 Sources: http://heuristnetwork.org/define-database-structure/ | https://www.advanced-ict.info/databases/structure.html
 
