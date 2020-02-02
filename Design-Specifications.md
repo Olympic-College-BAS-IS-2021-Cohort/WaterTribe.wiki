@@ -19,7 +19,9 @@ Primary Fields:
    * Work
    * Activities/Projects
 
-Field Types being used: text, whole numbers, decimal numbers, dates
+Field Types: text, whole numbers, decimal numbers, dates
+
+Table Structure
 
 ![](https://i.imgur.com/Ln8HbdM.png)
 
@@ -27,7 +29,15 @@ Sources: http://heuristnetwork.org/define-database-structure/ | https://www.adva
 
 *********************************
 
-**Design Considerations** Written by: (Source: https://en.wikipedia.org/wiki/Software_design)
+**Use of External Files (Written by: Bernardo Pepa)**
+
+All data will be stored in the database on the web server (AWS - Amazon Web Services).
+Additional storage sites are not expected to be used at this time. 
+
+*********************************
+
+**Design Considerations (Written by: Kim Tewksbury)**
+
 * Compatibility – It must work on the chrome browser at a bare minimum.
 * Extensibility – This works closely with modularity since we are a modular design approach.
 * Modularity – It will be developed where additional work packages may be added and integrated regularly with testing each package being able to be integrated seamlessly.
@@ -40,3 +50,5 @@ Sources: http://heuristnetwork.org/define-database-structure/ | https://www.adva
 * Performance – The website should operate fine and the responsiveness will be addressed as we will be following website / coding standards addressing this.
 * Portability – We are designing the website to adhere to responsive design specifications and expand to other browsers.
 * Scalability – This is almost entirely dependent on our Host.
+
+Source: https://en.wikipedia.org/wiki/Software_design
