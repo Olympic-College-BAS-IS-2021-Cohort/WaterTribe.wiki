@@ -1,22 +1,28 @@
 wireframe diagram of web site : what are the pages, and what will they show, how are they connected?
 
+***************************
 
-**Database Structure** (Source: http://heuristnetwork.org/define-database-structure/)
+**Database Structure (Written by: Bernardo Pepa)** 
 
-Record Types - These define the type of entities or research objects you wish to capture (e.g. Person).
-Person (One record for each Team Member)
+Record Types - These define the type of entities or research objects you wish to capture (e.g. Web Page, Person, Organization, Digital Media, etc.).
+
+Primary Record Type: Person
+Other Record Type: Digital media item (image)
+Note: Each team member will have their own record in the database. 
 
 Fields - These are the properties or attributes that describe your record types (e.g. Gender, Age, Height etc.).
-Name (First and Last)
-IT background of each member (Education, Work, Activities/Projects)
 
-Team Member's Name
+Primary Fields:
+Team Member's Name (First and Last)
 Image of Each Cohort Member
 IT Background (Education, Work, Activities/Projects)
 
-One Record 
+Field Types being used: text, whole numbers, decimal numbers, dates
 
 
+Sources: http://heuristnetwork.org/define-database-structure/ | https://www.advanced-ict.info/databases/structure.html
+
+*********************************
 
 **Design Considerations** Written by: (Source: https://en.wikipedia.org/wiki/Software_design)
 * Compatibility – It must work on the chrome browser at a bare minimum.
