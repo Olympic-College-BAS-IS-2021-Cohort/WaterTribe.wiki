@@ -24,7 +24,7 @@ Primary Fields:
 
 Field Types: text, whole numbers, decimal numbers, dates
 
-Table Structure
+Table Structure Sample
 
 ![](https://i.imgur.com/Ln8HbdM.png)
 
