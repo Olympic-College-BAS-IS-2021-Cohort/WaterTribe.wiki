@@ -1,5 +1,5 @@
 
-**Design Considerations** 
+**Design Considerations** (https://en.wikipedia.org/wiki/Software_design)
 * Compatibility – It must work on the chrome browser at a bare minimum.
 * Extensibility – This works closely with modularity since we are a modular design approach.
 * Modularity – It will be developed where additional work packages may be added and integrated regularly with testing each package being able to be integrated seamlessly.
@@ -12,4 +12,3 @@
 * Performance – The website should operate fine and the responsiveness will be addressed as we will be following website / coding standards addressing this.
 * Portability – We are designing the website to adhere to responsive design specifications and expand to other browsers.
 * Scalability – This is almost entirely dependent on our Host.
-Source: https://en.wikipedia.org/wiki/Software_design
