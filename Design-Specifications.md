@@ -1,5 +1,24 @@
+wireframe diagram of web site : what are the pages, and what will they show, how are they connected?
 
-**Design Considerations** (https://en.wikipedia.org/wiki/Software_design)
+
+**Database Structure** (Source: http://heuristnetwork.org/define-database-structure/)
+
+Record Types - These define the type of entities or research objects you wish to capture (e.g. Person).
+Person (One record for each Team Member)
+
+Fields - These are the properties or attributes that describe your record types (e.g. Gender, Age, Height etc.).
+Name (First and Last)
+IT background of each member (Education, Work, Activities/Projects)
+
+Team Member's Name
+Image of Each Cohort Member
+IT Background (Education, Work, Activities/Projects)
+
+One Record 
+
+
+
+**Design Considerations** Written by: (Source: https://en.wikipedia.org/wiki/Software_design)
 * Compatibility – It must work on the chrome browser at a bare minimum.
 * Extensibility – This works closely with modularity since we are a modular design approach.
 * Modularity – It will be developed where additional work packages may be added and integrated regularly with testing each package being able to be integrated seamlessly.
