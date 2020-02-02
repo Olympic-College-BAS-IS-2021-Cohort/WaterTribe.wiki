@@ -12,4 +12,4 @@
 * Performance – The website should operate fine and the responsiveness will be addressed as we will be following website / coding standards addressing this.
 * Portability – We are designing the website to adhere to responsive design specifications and expand to other browsers.
 * Scalability – This is almost entirely dependent on our Host.
-* Source: https://en.wikipedia.org/wiki/Software_design
+Source: https://en.wikipedia.org/wiki/Software_design
