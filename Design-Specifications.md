@@ -7,7 +7,7 @@ Pages will be connected via navigation links. The user panel will be only access
 
 What will each page show:
 * **Home page** will show nav links, brief team member bios with links to the individual portfolios to get more info. There will be a Search bar, Login bar. Each Team Member Bio will have an Image.
-* * Individual Portfolios will have a similar layout to the Home Page but with a lot more detailed info about each team member
+* **Individual Portfolios** will have a similar layout to the Home Page but with a lot more detailed info about each team member
 * **F.A.Q** will have just some Questions and answer about our team and the website
 * **User Panel** will have the ability to manage user settings, upload files, etc.
 * **About and Contact Us** page will have information about our team as well a submission form to contact our team (This possibly will split into two separate pages)
