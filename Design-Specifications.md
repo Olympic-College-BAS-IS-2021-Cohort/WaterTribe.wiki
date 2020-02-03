@@ -1,5 +1,19 @@
-wireframe diagram of web site : what are the pages, and what will they show, how are they connected?
-![](https://imgur.com/ffdjNJJ)
+
+**Wireframe diagram of the group portfolio website (Written by Zhenya Weston)**
+
+Website Pages: Home Page, three individual portfolios, F,A,Q, User Panel, About and Contact Us page.
+
+Pages will be connected via navigation links. The user panel will be only accessed after logging in with a user account and will be able to edit individual portfolios based on user privileges.
+
+What will each page show:
+* **Home page** will show nav links, brief team member bios with links to the individual portfolios to get more info. There will be a Search bar, Login bar. Each Team Member Bio will have an Image.
+* * Individual Portfolios will have a similar layout to the Home Page but with a lot more detailed info about each team member
+* **F.A.Q** will have just some Questions and answer about our team and the website
+* **User Panel** will have the ability to manage user settings, upload files, etc.
+* **About and Contact Us** page will have information about our team as well a submission form to contact our team (This possibly will split into two separate pages)
+
+Link to wire diagram is below:
+https://imgur.com/ffdjNJJ 
 ***************************
 
 **Database Structure (Written by: Bernardo Pepa)** 
