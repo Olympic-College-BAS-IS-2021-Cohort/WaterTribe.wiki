@@ -1,5 +1,5 @@
 wireframe diagram of web site : what are the pages, and what will they show, how are they connected?
-
+![](https://imgur.com/ffdjNJJ)
 ***************************
 
 **Database Structure (Written by: Bernardo Pepa)** 
