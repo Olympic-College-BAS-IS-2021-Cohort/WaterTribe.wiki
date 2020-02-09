@@ -6,9 +6,11 @@ Zhenya Weston
 The following topics covered in our meeting.
 
 Work done so far
-Kim – Updates, Research, Documentation
-Bernardo - Research on databases | data prototyping, Filters, data input validation, XSS, GET & POST, PHP forms, Documentation
-Zhenya -Website Prototyping / Wireframe, Documentation
+* Kim – Updates, Research ( Testing/  checklist for best practices), Documentation, Project Management
+* Bernardo - Research on databases | data prototyping, Filters, data input validation, XSS, GET & POST, PHP forms, Documentation
+* Zhenya -Website Prototyping / Wireframe, Documentation
+
+
 
 Work to do until completion
 Kim – Finalize hosting options, website/ database testing… security/ usability testing
