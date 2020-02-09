@@ -11,21 +11,21 @@ Work done so far
 * Zhenya -Website Prototyping / Wireframe, Documentation
 
 
-
 Work to do until completion
-Kim – Finalize hosting options, website/ database testing… security/ usability testing
-Bernardo – working model of database, database integration to website
-Zhenya – integrating JavaScript into website,
+* Kim – Finalize hosting options, website/ database testing… security/ usability testing
+* Bernardo – working model of database, database integration to website
+* Zhenya – integrating JavaScript into website
+
 
 Plan for the next week
-Kim – Get hosting information/ deployment information, testing website against checklist
-Bernardo – Working version of the database
-Zhenya – finish first build of website
+* Kim – Get hosting information/ deployment information, testing website against checklist
+* Bernardo – Working version of the database
+* Zhenya – finish first build of website
 
 Issues / help needed
-Kim - none so far/ getting hosting information
-Bernardo – nothing to report
-Zhenya – working with the CMS
-ALL – working on a technical deficit since we are learning as we go.
+* Kim - none so far/ getting hosting information
+* Bernardo – nothing to report
+* Zhenya – working with the CMS
+* ALL – we are working with a technical deficit since we are learning as we go.
 
 A Kanban board can be used to help with the presentation
