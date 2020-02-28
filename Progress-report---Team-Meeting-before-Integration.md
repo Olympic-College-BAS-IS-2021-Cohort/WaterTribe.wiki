@@ -26,7 +26,7 @@ Because our database may not work well with our choice of tools, we may need to 
 
 Thankfully, because of web flow our integration may not run into any major risks because it works with dynamically generated content through the use of a spreadsheet or a CSV. Unfortunately integration may be 1 way as web flow permits foreign platforms to be imported though it is unknown if the reverse is true.
 
-If anything needs to be done to ensure success - if we are following our Technical specifications sheet on our teams wiki and documented project requirements, we are all met for that criteria. Any additional work done at this point is purely to enhance functionality.
+If anything needs to be done to ensure success - if we are following our design specifications sheet on our teams wiki and documented project requirements, we are all met for that criteria. Any additional work done at this point is purely to enhance functionality.
 
-The exit criteria is referenced as part of the technology specifications page.
+The exit criteria is referenced as part of the design specifications page.
 
