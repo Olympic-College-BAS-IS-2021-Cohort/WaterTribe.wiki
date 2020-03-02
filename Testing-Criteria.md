@@ -13,7 +13,8 @@ Best practices dictate that when following best practices for web application de
       URL manipulation via GET and using POST especially when handling sensitive content.
 4.MISC.
 Password Cracking (Running a list of the most commonly used PWords / Unames)
-	Cookie handling ( Making sure the site does not store cookies and if it must, have tokens expire and stored credials are encrypted)
+	Cookie handling 
+( Making sure the site does not store cookies and if it must, have tokens expire and stored credentials are encrypted)
 		
 Static Code analysis
 
