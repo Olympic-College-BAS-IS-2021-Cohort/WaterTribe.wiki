@@ -17,5 +17,5 @@ Password Cracking (Running a list of the most commonly used PWords / Unames)
 ( Making sure the site does not store cookies and if it must, have tokens expire and stored credentials are encrypted)
 		
 Static Code analysis
-
+Ensuring accounts and resources that are unneeded are removed / disabled and defaults are changed
 
