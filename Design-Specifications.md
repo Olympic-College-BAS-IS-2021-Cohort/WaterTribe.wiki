@@ -18,6 +18,9 @@ https://imgur.com/ffdjNJJ
 
 **Database Structure (Written by: Bernardo Pepa)** 
 
+Updated 3/2/20:
+Database structure is still the same; however, the primary programming language is Javascript and it's being hosted on Webflow's own databases. 
+
 Programming Language: PHP
 Database: MySQL
 
@@ -47,6 +50,9 @@ Sources: http://heuristnetwork.org/define-database-structure/ | https://www.adva
 *********************************
 
 **Use of External Files (Written by: Bernardo Pepa)**
+
+Updated 3/2/20: 
+All data will now be stored in Webflow's own databases. 
 
 All data will be stored in the database on the web server (AWS - Amazon Web Services).
 Additional storage sites are not expected to be used at this time. 
