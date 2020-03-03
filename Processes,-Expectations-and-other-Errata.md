@@ -6,7 +6,7 @@
 
 * Front End developer - Must make regular contributions towards the website and CMS as necessary to ensure the delivery of the project.
 
-*Back End developer - Must make regular contributions / progress towards establishing a database and work with the front end for inter-operability.*
+* Back End developer - Must make regular contributions / progress towards establishing a database and work with the front end for inter-operability.
 
 All team members are expected to meet up and report to the other cross functional teams and project owner weekly.
 Team members may also meet at Managers discretion or teams discretion if additional feedback is necessary.
