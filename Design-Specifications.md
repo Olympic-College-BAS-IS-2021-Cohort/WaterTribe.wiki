@@ -19,7 +19,7 @@ https://imgur.com/ffdjNJJ
 **Database Structure (Written by: Bernardo Pepa)** 
 
 Updated 3/2/20:
-Database structure is still the same; however, the primary programming language is Javascript and it's being hosted on Webflow's own databases. 
+Database structure is still the same; however, we are using Webflow's own CMS databases (non-SQL).
 
 Programming Language: PHP
 Database: MySQL
