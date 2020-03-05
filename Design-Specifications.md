@@ -64,12 +64,13 @@ Additional storage sites are not expected to be used at this time.
 * Compatibility – It must work on the chrome browser at a bare minimum.
 * Extensibility – This works closely with modularity since we are a modular design approach.
 * Modularity – It will be developed where additional work packages may be added and integrated regularly with testing each package being able to be integrated seamlessly.
-* Fault-Tolerance –Web-Flow will be our host so any risk for critical faults are transferred to our host and we will be versioning control.
+* Fault-Tolerance – Web-Flow will be our host so any risk for critical faults are transferred to our host and we will be versioning control.
 * Maintainability – We are using a simple design approach, so any delivery items are going to be simple and not overly complex and will be designing as we are debugging, following a checklist/ standard.
-* Reliability – The website is a simple design and low function and our host will ensure website reliability.Reusability – this is literally the same thing as modularity.
+* Reliability – The website is a simple design and low function and our host will ensure website reliability.
+* Re-usability – this is literally the same thing as modularity.
 * Robustness – This is nil because the website will be of a simple design following a modular design approach. It will also be tested against practices checklists.
 * Security – Our website will be developed with best practices in mind, testing using a best practices checklist and hallway/ end user testing. we will also be working with developing access controls.
-* Usability – This is a simple website design so usability should not be too big of a concern, the only usability thing that may challenge this will be integrating our Access controls. as we are designing a simple portfolio website the amount of a learning curve is next to nil as it is just a dynamic webpage.
+* Usability – This is a simple website design so usability should not be too big of a concern, the only usability thing that may challenge this will be integrating our Access controls. as we are designing a simple portfolio website the amount of a learning curve is next to nil as it is just a dynamic web page.
 * Performance – The website should operate fine and the responsiveness will be addressed as we will be following website / coding standards addressing this.
 * Portability – We are designing the website to adhere to responsive design specifications and expand to other browsers.
 * Scalability – This is almost entirely dependent on our Host.
