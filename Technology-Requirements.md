@@ -44,7 +44,6 @@ https://www.hackreactor.com/blog/why-javascript-is-the-best-coding-language-to-l
 
 **Hosting and Testing:(Written by: Kim Tewksbury)**
 
-For our website and hosting services, we are decidedly caught between the options of utilizing a 3rd party provider such as services procured from Amazon Web Services (AWS)and the option of hosting our website from a virtual machine provided to us through our institution.
+For our website and hosting services, we are going to be hosting our website as part of the services offered by our development environment provided by web flow.
 
-Testing our website we are planning on utilizing a number of tools and software/ framework packages designed to stress test and evaluate how our website will respond to working with other dynamic content such as that which would be provided as part of our cohort integration but also tools such as Samurai WTF and similarly designed tools to harden our content and follow best practices for website design and security guidelines.
-
+We will be testing our website against a best practices checklist and perform end user functionality/ hallway testing.
