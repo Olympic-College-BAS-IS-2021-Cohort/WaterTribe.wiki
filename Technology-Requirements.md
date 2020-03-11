@@ -34,7 +34,7 @@ Source: https://www.omkarsoft.com/blog/top-benefits-using-php-mysql-developing-d
 *****************************************************************************************************
 
 
-**Client-Side Language: JavaScript, HTML5, and CSS3: (Written by: Zhenya Weston)**
+**Client-Side Language: JavaScript, HTML5, and CSS3 (Webflow): (Written by: Zhenya Weston)**
 
 For client-side languages, we chose JavaScript. HTML5 and CSS3 we will be using in the process of creating a responsive and dynamic portfolio website. The website must be responsive enough to accommodate various types of devices such as PCs, tablets, and phones. CSS3 will add extensively to an overall appearance to the website such as background colors, layouts, and fonts. JavaScript will be used to validate forms that will be used on our website and provide many interactive features to our website such as slides, pop-up menus, etc. 
 
