@@ -17,6 +17,8 @@ Source: IS 302 - Portfolio Website Project Requirements
 
 **Database – PHP / MySQL (Written by: Bernardo Pepa)**
 
+Updated(3/10/20): We are using Webflow's own CMS databases (non-SQL).
+
 We will be using PHP and MySQL to handle all the database needs. PHP is a server-side scripting language that can be used to connect and manipulate databases. MySQL is one of the most popular database systems used with PHP. 
 
 Some of the benefits of using PHP and MySQL in Web Development include:
